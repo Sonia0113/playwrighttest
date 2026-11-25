@@ -1,0 +1,44 @@
+Wifi – Playwright
+Password – 2k26@PLAY
+
+Drive : 
+https://drive.google.com/drive/folders/1-GJi2Y9UJR5rZGUhO5dcR-nP9ovTSqXl
+
+Wedsite:
+https://demowebshop.tricentis.com/
+https://automationexercise.com/login
+https://testautomationpractice.blogspot.com/
+https://demoqa.com/automation-practice-form
+
+
+Login Creds:
+Email : sontest123@gmail.com
+Password : sontest123
+
+2 menthods
+Identify 
+Assertions
+Chaining of locators
+Filter
+End to end test case
+
+
+npx playwright codegen
+
+
+
+Document object model
+Page object and its functions
+Expect: list of assertions
+
+
+
+dialog.accept – Simple Alert
+dialog.dismiss – Confirmtion Alert
+dialog.accept(msg) – Prompt Alert
+
+
+Grouping use –grep-group1
+
+
+
